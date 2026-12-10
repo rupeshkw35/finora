@@ -47,9 +47,6 @@ export function About({ data }: { data: AboutData }) {
           >
             <Icon name="chart" className="size-6 max-[540px]:size-[21px]" />
           </a>
-          <div className="absolute bottom-2.5 left-0 w-[45%] text-[10px] leading-[1.8] tracking-[0.025em] text-[#718096] max-[800px]:bottom-[13px] max-[540px]:bottom-[7px] max-[540px]:w-[46%] max-[540px]:text-[8px]">
-            People. Perspective. Possibility.
-          </div>
         </div>
         <div className="[&>[data-heading]]:mb-[30px] [&_[data-accent]]:block [&_h2]:text-[47px] [&_[data-description]]:text-[15px] max-[1180px]:[&_h2]:text-[41px] max-[1000px]:[&_h2]:text-4xl max-[1000px]:[&_[data-description]]:text-sm max-[800px]:[&_h2]:text-[44px] max-[800px]:[&_[data-description]]:max-w-[600px] max-[800px]:[&_[data-description]]:text-base max-[540px]:[&_h2]:text-4xl max-[540px]:[&_[data-description]]:text-[15px]">
           <Heading data={data} align="left" />

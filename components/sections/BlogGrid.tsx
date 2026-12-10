@@ -32,7 +32,9 @@ export function BlogGrid({
       )
     : data.items.slice(0, 3);
   return (
-    <section className={`${section} border-t border-[#edf0f5]`}>
+    <section
+      className={`${section} ${!full ? "pt-12 max-[1000px]:pt-10 max-[540px]:pt-8" : ""} border-t border-[#edf0f5]`}
+    >
       <div className={container}>
         <Heading data={data} />
         {full && (

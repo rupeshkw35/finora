@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getSection, services, site, template } from "@/data";
 import { Logo } from "@/components/ui/Logo";
 import { Icon } from "@/components/ui/Icon";
+import { BackToTop } from "@/components/ui/BackToTop";
 import { container, focus } from "@/components/ui/styles";
 
 const columnTitle =
@@ -75,17 +76,22 @@ export function Footer() {
       <div
         className={`${container} relative flex items-center justify-between gap-6 border-t border-white/[0.082] py-[26px] pr-[60px] max-[540px]:flex-col max-[540px]:items-start max-[540px]:gap-2.5 max-[540px]:py-6`}
       >
-        <p className="text-[10px] text-[#788fae]">{data.copyright}</p>
+        <p className="text-[10px] text-[#788fae]">
+          {data.copyright} <span className="mx-1.5 text-[#607a9c]">·</span>{" "}
+          Powered by{" "}
+          <a
+            href="https://lestow.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`text-[#abc7ed] underline underline-offset-2 transition-colors hover:text-white ${focus}`}
+          >
+            Lestow
+          </a>
+        </p>
         <p className="text-[9px] text-[#607a9c] max-[540px]:max-w-[290px]">
           {site.previewNotice}
         </p>
-        <a
-          href="#top"
-          aria-label="Back to top"
-          className={`absolute right-0 flex size-[35px] items-center justify-center rounded-full border border-white/15 text-[17px] text-[#9fbbdf] transition-colors duration-200 hover:border-[#8baad5] max-[540px]:top-[26px] ${focus}`}
-        >
-          ↑
-        </a>
+        <BackToTop />
       </div>
     </footer>
   );

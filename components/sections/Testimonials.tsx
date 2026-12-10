@@ -18,7 +18,9 @@ export function Testimonials({
   const count = Math.ceil(data.items.length / 3);
   const items = full ? data.items : data.items.slice(page * 3, page * 3 + 3);
   return (
-    <section className={section}>
+    <section
+      className={`${section} ${!full ? "pb-12 max-[1000px]:pb-10 max-[540px]:pb-8" : ""}`}
+    >
       <div className={container}>
         <Heading data={data} />
         <div
