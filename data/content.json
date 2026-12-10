@@ -1,0 +1,1226 @@
+{
+  "Finora": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Site": "FinoraSite1",
+          "Topbar": "FinoraTopbar1",
+          "Header": "FinoraHeader1",
+          "Footer": "FinoraFooter1"
+        },
+        "pages": {
+          "home": {
+            "title": "Invest Smart. Grow Together.",
+            "description": "Your trusted partner in building financial growth through smart investments and innovative solutions.",
+            "components": [
+              {
+                "key": "Hero",
+                "component": "FinoraHomeHero1"
+              },
+              {
+                "key": "About",
+                "component": "FinoraAbout1"
+              },
+              {
+                "key": "Services",
+                "component": "FinoraServices1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "FinoraWhyChooseUs1"
+              },
+              {
+                "key": "HowItWorks",
+                "component": "FinoraHowItWorks1"
+              },
+              {
+                "key": "CTA",
+                "component": "FinoraCTA1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "FinoraTestimonials1"
+              },
+              {
+                "key": "Blog",
+                "component": "FinoraBlog1"
+              }
+            ]
+          },
+          "about": {
+            "title": "About Us",
+            "description": "Meet your partner in a more confident financial future.",
+            "components": [
+              {
+                "key": "Hero",
+                "component": "FinoraAboutHero1"
+              },
+              {
+                "key": "About",
+                "component": "FinoraAbout1"
+              },
+              {
+                "key": "Values",
+                "component": "FinoraValues1"
+              },
+              {
+                "key": "Services",
+                "component": "FinoraServices1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "FinoraWhyChooseUs1"
+              },
+              {
+                "key": "HowItWorks",
+                "component": "FinoraHowItWorks1"
+              },
+              {
+                "key": "CTA",
+                "component": "FinoraCTA1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "FinoraTestimonials1"
+              },
+              {
+                "key": "Blog",
+                "component": "FinoraBlog1"
+              }
+            ]
+          },
+          "team": {
+            "title": "Our Team",
+            "description": "Good people. Thoughtful perspectives. Meet the people behind Finora.",
+            "components": [
+              {
+                "key": "Team",
+                "component": "FinoraTeam1"
+              },
+              {
+                "key": "Values",
+                "component": "FinoraValues1"
+              },
+              {
+                "key": "CTA",
+                "component": "FinoraCTA1"
+              }
+            ]
+          },
+          "testimonials": {
+            "title": "Testimonials",
+            "description": "Different journeys. A shared sense of confidence.",
+            "components": [
+              {
+                "key": "Testimonials",
+                "component": "FinoraTestimonials1"
+              },
+              {
+                "key": "CTA",
+                "component": "FinoraCTA1"
+              }
+            ]
+          },
+          "services": {
+            "title": "Our Services",
+            "description": "Investment solutions for every chapter of your life.",
+            "components": [
+              {
+                "key": "Services",
+                "component": "FinoraServices1"
+              },
+              {
+                "key": "HowItWorks",
+                "component": "FinoraHowItWorks1"
+              },
+              {
+                "key": "FAQ",
+                "component": "FinoraFAQ1"
+              },
+              {
+                "key": "CTA",
+                "component": "FinoraCTA1"
+              }
+            ]
+          },
+          "services-details": {
+            "title": "Service Details",
+            "description": "Explore a more informed approach to investing.",
+            "components": []
+          },
+          "blog": {
+            "title": "Insights & Ideas",
+            "description": "A little perspective can make a big difference.",
+            "components": [
+              {
+                "key": "Blog",
+                "component": "FinoraBlog1"
+              },
+              {
+                "key": "CTA",
+                "component": "FinoraCTA1"
+              }
+            ]
+          },
+          "blog-details": {
+            "title": "Blog Details",
+            "description": "Ideas and perspectives for your investment journey.",
+            "components": []
+          },
+          "enquire-now": {
+            "title": "Enquire Now",
+            "description": "Your goals matter. Let’s start a conversation.",
+            "components": [
+              {
+                "key": "Enquiry",
+                "component": "FinoraEnquiry1"
+              }
+            ]
+          },
+          "contact": {
+            "title": "Contact Us",
+            "description": "We’re here for your next step.",
+            "components": [
+              {
+                "key": "Contact",
+                "component": "FinoraContact1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Site": {
+        "variants": {
+          "FinoraSite1": {
+            "name": "Finora",
+            "title": "Finora — Invest Smart, Grow Together",
+            "description": "Discover a more confident financial future with Finora. Explore investment services, market insights, and guidance shaped around your goals.",
+            "phone": "+91 98765 43210",
+            "phoneHref": "tel:+919876543210",
+            "email": "info@finora.com",
+            "address": "123 Business Park, Andheri (E), Mumbai, Maharashtra 400099",
+            "hours": "Mon – Sat, 9:00 AM – 6:00 PM",
+            "tagline": "Your Trusted Partner in Wealth Building",
+            "previewNotice": "Template preview: people, testimonials, figures, and contact details are illustrative."
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "FinoraHeader1": {
+            "links": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About Us",
+                "href": "/about"
+              },
+              {
+                "label": "Services",
+                "href": "/services"
+              },
+              {
+                "label": "Team",
+                "href": "/team"
+              },
+              {
+                "label": "Blog",
+                "href": "/blog"
+              },
+              {
+                "label": "Contact Us",
+                "href": "/contact"
+              }
+            ],
+            "moreLinks": [
+              {
+                "label": "All Services",
+                "href": "/services"
+              },
+              {
+                "label": "Client Stories",
+                "href": "/testimonials"
+              },
+              {
+                "label": "Enquire Now",
+                "href": "/enquire-now"
+              }
+            ],
+            "cta": {
+              "label": "Let’s Talk",
+              "href": "/enquire-now"
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "FinoraFooter1": {
+            "quickLinks": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About Us",
+                "href": "/about"
+              },
+              {
+                "label": "Services",
+                "href": "/services"
+              },
+              {
+                "label": "Team",
+                "href": "/team"
+              },
+              {
+                "label": "Testimonials",
+                "href": "/testimonials"
+              },
+              {
+                "label": "Blog",
+                "href": "/blog"
+              },
+              {
+                "label": "Enquire Now",
+                "href": "/enquire-now"
+              },
+              {
+                "label": "Contact Us",
+                "href": "/contact"
+              }
+            ],
+            "copyright": "© 2026 Finora. All rights reserved."
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "FinoraHomeHero1": {
+            "eyebrow": "A CLEARER PERSPECTIVE ON WEALTH",
+            "title": "Your future.",
+            "highlight": "Well invested.",
+            "description": "More clarity. More possibility. Discover a thoughtful approach to investing, built around the life you want to lead.",
+            "primary": {
+              "label": "Explore Investments",
+              "href": "/services"
+            },
+            "secondary": {
+              "label": "Discover Finora",
+              "href": "/about"
+            },
+            "image": "/images/hero-finora.png",
+            "metric": "Your future, first.",
+            "metricLabel": "Thoughtful decisions. Lasting possibilities.",
+            "stackedTitle": true,
+            "footnote": "A thoughtful approach. A lasting partnership.",
+            "principles": [
+              "Personal guidance",
+              "Research-led thinking",
+              "Long-term perspective"
+            ],
+            "cardLabel": "THE FINORA PHILOSOPHY"
+          },
+          "FinoraAboutHero1": {
+            "eyebrow": "THE PEOPLE. THE PERSPECTIVE. THE PURPOSE.",
+            "title": "Your progress.",
+            "highlight": "Our purpose.",
+            "description": "We believe financial confidence starts with being understood. Meet a more personal approach to your investment journey.",
+            "primary": {
+              "label": "Meet Our Team",
+              "href": "/team"
+            },
+            "secondary": {
+              "label": "Our Philosophy",
+              "href": "#our-values"
+            },
+            "image": "/images/hero-finora.png",
+            "metric": "Your future, first.",
+            "metricLabel": "Thoughtful decisions. Lasting possibilities.",
+            "stackedTitle": true,
+            "footnote": "A thoughtful approach. A lasting partnership.",
+            "principles": [
+              "Personal guidance",
+              "Research-led thinking",
+              "Long-term perspective"
+            ],
+            "cardLabel": "THE FINORA PHILOSOPHY"
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "FinoraAbout1": {
+            "eyebrow": "A DIFFERENT KIND OF PARTNERSHIP",
+            "title": "Built around you.",
+            "highlight": "And what’s next.",
+            "description": "Behind every investment is a person, a purpose, and a possibility. We bring clear thinking, considered research, and personal attention to help you move forward with confidence.",
+            "image": "/images/team-collaboration.jpg",
+            "secondaryImage": "/images/office.jpg",
+            "experience": "People first.",
+            "experienceLabel": "Always. Without exception.",
+            "stats": [
+              {
+                "icon": "shield",
+                "title": "Clarity",
+                "description": "At every step"
+              },
+              {
+                "icon": "users",
+                "title": "Care",
+                "description": "For your goals"
+              },
+              {
+                "icon": "document",
+                "title": "Insight",
+                "description": "With perspective"
+              },
+              {
+                "icon": "headphones",
+                "title": "Support",
+                "description": "For the journey"
+              }
+            ],
+            "cta": {
+              "label": "Get to Know Us",
+              "href": "/about#our-values"
+            }
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "FinoraServices1": {
+            "eyebrow": "POSSIBILITIES, WITH PERSPECTIVE",
+            "title": "One ambition.",
+            "highlight": "Many ways forward.",
+            "description": "From your first investment to your next chapter, explore solutions designed to bring your bigger picture into focus.",
+            "items": [
+              {
+                "slug": "equity-trading",
+                "icon": "chart",
+                "title": "Equity Trading",
+                "description": "Access global & local markets with expert tools.",
+                "image": "/images/trading.jpg",
+                "overview": "Participate in the stock market with a clear plan. Explore listed companies, understand market movements, and bring a more informed approach to every investment.",
+                "features": [
+                  {
+                    "icon": "globe",
+                    "title": "Market access",
+                    "description": "Explore investment opportunities across a range of sectors."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Thoughtful tools",
+                    "description": "Make sense of market data and your investment choices."
+                  },
+                  {
+                    "icon": "document",
+                    "title": "Research & insights",
+                    "description": "Bring context and clarity to your investment decisions."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Personal guidance",
+                    "description": "Start with a conversation about your goals and risk appetite."
+                  }
+                ],
+                "benefits": [
+                  "A clear view of your investment options",
+                  "Research to support informed decisions",
+                  "A plan shaped around your financial goals",
+                  "A considered approach to understanding risk",
+                  "Ongoing reviews as your needs evolve",
+                  "Support at every stage of your journey"
+                ]
+              },
+              {
+                "slug": "mutual-funds",
+                "icon": "coins",
+                "title": "Mutual Funds",
+                "description": "Invest for a better future with trusted funds.",
+                "image": "/images/growth.jpg",
+                "overview": "Discover a range of professionally managed funds. Understand how different asset classes, time horizons, and investment approaches can fit into your financial plan.",
+                "features": [
+                  {
+                    "icon": "globe",
+                    "title": "Market access",
+                    "description": "Explore investment opportunities across a range of sectors."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Thoughtful tools",
+                    "description": "Make sense of market data and your investment choices."
+                  },
+                  {
+                    "icon": "document",
+                    "title": "Research & insights",
+                    "description": "Bring context and clarity to your investment decisions."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Personal guidance",
+                    "description": "Start with a conversation about your goals and risk appetite."
+                  }
+                ],
+                "benefits": [
+                  "A clear view of your investment options",
+                  "Research to support informed decisions",
+                  "A plan shaped around your financial goals",
+                  "A considered approach to understanding risk",
+                  "Ongoing reviews as your needs evolve",
+                  "Support at every stage of your journey"
+                ]
+              },
+              {
+                "slug": "ipo-investments",
+                "icon": "rocket",
+                "title": "IPO Investments",
+                "description": "Get early access to promising opportunities.",
+                "image": "/images/office.jpg",
+                "overview": "Explore companies entering the public markets. Learn how an initial public offering works, read offer documents, and understand the risks before applying.",
+                "features": [
+                  {
+                    "icon": "globe",
+                    "title": "Market access",
+                    "description": "Explore investment opportunities across a range of sectors."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Thoughtful tools",
+                    "description": "Make sense of market data and your investment choices."
+                  },
+                  {
+                    "icon": "document",
+                    "title": "Research & insights",
+                    "description": "Bring context and clarity to your investment decisions."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Personal guidance",
+                    "description": "Start with a conversation about your goals and risk appetite."
+                  }
+                ],
+                "benefits": [
+                  "A clear view of your investment options",
+                  "Research to support informed decisions",
+                  "A plan shaped around your financial goals",
+                  "A considered approach to understanding risk",
+                  "Ongoing reviews as your needs evolve",
+                  "Support at every stage of your journey"
+                ]
+              },
+              {
+                "slug": "derivatives",
+                "icon": "chart",
+                "title": "Derivatives",
+                "description": "Manage your risk with advanced strategies.",
+                "image": "/images/trading.jpg",
+                "overview": "Explore futures and options with an emphasis on understanding exposure. Learn about contract structures, margin requirements, and the risks of leveraged instruments.",
+                "features": [
+                  {
+                    "icon": "globe",
+                    "title": "Market access",
+                    "description": "Explore investment opportunities across a range of sectors."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Thoughtful tools",
+                    "description": "Make sense of market data and your investment choices."
+                  },
+                  {
+                    "icon": "document",
+                    "title": "Research & insights",
+                    "description": "Bring context and clarity to your investment decisions."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Personal guidance",
+                    "description": "Start with a conversation about your goals and risk appetite."
+                  }
+                ],
+                "benefits": [
+                  "A clear view of your investment options",
+                  "Research to support informed decisions",
+                  "A plan shaped around your financial goals",
+                  "A considered approach to understanding risk",
+                  "Ongoing reviews as your needs evolve",
+                  "Support at every stage of your journey"
+                ]
+              },
+              {
+                "slug": "research-advisory",
+                "icon": "document",
+                "title": "Research & Advisory",
+                "description": "Make informed decisions with expert insights.",
+                "image": "/images/analytics.jpg",
+                "overview": "Turn information into understanding. Our research-led approach brings together company analysis, market context, and thoughtful perspectives for your investment journey.",
+                "features": [
+                  {
+                    "icon": "globe",
+                    "title": "Market access",
+                    "description": "Explore investment opportunities across a range of sectors."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Thoughtful tools",
+                    "description": "Make sense of market data and your investment choices."
+                  },
+                  {
+                    "icon": "document",
+                    "title": "Research & insights",
+                    "description": "Bring context and clarity to your investment decisions."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Personal guidance",
+                    "description": "Start with a conversation about your goals and risk appetite."
+                  }
+                ],
+                "benefits": [
+                  "A clear view of your investment options",
+                  "Research to support informed decisions",
+                  "A plan shaped around your financial goals",
+                  "A considered approach to understanding risk",
+                  "Ongoing reviews as your needs evolve",
+                  "Support at every stage of your journey"
+                ]
+              },
+              {
+                "slug": "portfolio-management",
+                "icon": "target",
+                "title": "Portfolio Management",
+                "description": "A considered approach to growing your wealth.",
+                "image": "/images/growth.jpg",
+                "overview": "Build a portfolio around the things that matter to you. Start with your goals, understand your risk appetite, and review your investment mix as your needs change.",
+                "features": [
+                  {
+                    "icon": "globe",
+                    "title": "Market access",
+                    "description": "Explore investment opportunities across a range of sectors."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Thoughtful tools",
+                    "description": "Make sense of market data and your investment choices."
+                  },
+                  {
+                    "icon": "document",
+                    "title": "Research & insights",
+                    "description": "Bring context and clarity to your investment decisions."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Personal guidance",
+                    "description": "Start with a conversation about your goals and risk appetite."
+                  }
+                ],
+                "benefits": [
+                  "A clear view of your investment options",
+                  "Research to support informed decisions",
+                  "A plan shaped around your financial goals",
+                  "A considered approach to understanding risk",
+                  "Ongoing reviews as your needs evolve",
+                  "Support at every stage of your journey"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "FinoraWhyChooseUs1": {
+            "eyebrow": "THE FINORA DIFFERENCE",
+            "title": "Confidence comes",
+            "highlight": "from clarity.",
+            "description": "Good decisions need more than information. They need context, a considered approach, and a partner who sees your whole picture.",
+            "image": "/images/trading.jpg",
+            "items": [
+              {
+                "icon": "shield",
+                "title": "Trust & Transparency",
+                "description": "A considered approach to your financial future."
+              },
+              {
+                "icon": "chart",
+                "title": "In-Depth Market Insights",
+                "description": "Research-led perspectives for clearer decisions."
+              },
+              {
+                "icon": "coins",
+                "title": "A World of Investment Options",
+                "description": "Stocks, mutual funds, IPOs, and derivatives."
+              },
+              {
+                "icon": "headphones",
+                "title": "Dedicated Client Support",
+                "description": "Personalized assistance at every step."
+              }
+            ],
+            "cta": {
+              "label": "Know More About Us",
+              "href": "/about#our-values"
+            }
+          }
+        }
+      },
+      "HowItWorks": {
+        "variants": {
+          "FinoraHowItWorks1": {
+            "eyebrow": "YOUR NEXT CHAPTER",
+            "title": "A simple start.",
+            "highlight": "A thoughtful journey.",
+            "description": "From the first conversation to the bigger picture, we make each step feel clear.",
+            "items": [
+              {
+                "icon": "user",
+                "title": "Open an Account",
+                "description": "Complete a quick and easy registration process."
+              },
+              {
+                "icon": "shield",
+                "title": "Verify Your Details",
+                "description": "Secure your account with KYC verification."
+              },
+              {
+                "icon": "chart",
+                "title": "Start Investing",
+                "description": "Choose your preferred investment options."
+              },
+              {
+                "icon": "trophy",
+                "title": "Achieve Your Goals",
+                "description": "Build your future with a long-term plan."
+              }
+            ]
+          }
+        }
+      },
+      "CTA": {
+        "variants": {
+          "FinoraCTA1": {
+            "eyebrow": "LET’S LOOK AHEAD, TOGETHER",
+            "title": "Good decisions start",
+            "highlight": "with a conversation.",
+            "description": "Tell us what matters to you. We’ll help you explore what’s possible.",
+            "primary": {
+              "label": "Start a Conversation",
+              "href": "/enquire-now"
+            },
+            "secondary": {
+              "label": "Explore Our Approach",
+              "href": "/about"
+            }
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "FinoraTestimonials1": {
+            "eyebrow": "PERSPECTIVES THAT MATTER",
+            "title": "Individual journeys.",
+            "highlight": "Shared confidence.",
+            "description": "Behind every financial goal is a story. Here are a few perspectives from the journey.",
+            "demoLabel": "Illustrative client stories",
+            "items": [
+              {
+                "name": "Rohit Mehta",
+                "role": "Active Trader",
+                "quote": "Finora has completely changed my trading experience. The platform is easy to use and the support is outstanding!",
+                "image": "/images/amit.jpg"
+              },
+              {
+                "name": "Priya Sharma",
+                "role": "Long-Term Investor",
+                "quote": "Reliable, transparent and packed with powerful tools. Highly recommended for anyone serious about investing.",
+                "image": "/images/priya.jpg"
+              },
+              {
+                "name": "Amit Verma",
+                "role": "Professional Trader",
+                "quote": "A thoughtful investment experience. Great insights and a support team that takes the time to listen.",
+                "image": "/images/rohit.jpg"
+              },
+              {
+                "name": "Neha Kapoor",
+                "role": "First-Time Investor",
+                "quote": "I felt supported from the first conversation. Everything was explained clearly, at a pace that worked for me.",
+                "image": "/images/neha.jpg"
+              },
+              {
+                "name": "Karan Malhotra",
+                "role": "Business Owner",
+                "quote": "Having a clearer picture of my options has helped me take a more considered approach to my financial goals.",
+                "image": "/images/amit.jpg"
+              },
+              {
+                "name": "Sneha Rathi",
+                "role": "Working Professional",
+                "quote": "The personal attention makes a real difference. It’s reassuring to have someone to talk through the details with.",
+                "image": "/images/priya.jpg"
+              }
+            ]
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "FinoraBlog1": {
+            "eyebrow": "THE FINORA JOURNAL",
+            "title": "Fresh thinking.",
+            "highlight": "Lasting perspective.",
+            "description": "Ideas, insights, and a little perspective to help you see the bigger picture.",
+            "items": [
+              {
+                "slug": "investment-strategies",
+                "title": "Top 5 Investment Strategies for Long-Term Growth",
+                "category": "Investment Tips",
+                "date": "Dec 15, 2026",
+                "day": "15",
+                "month": "Dec",
+                "image": "/images/trading.jpg",
+                "excerpt": "Build better investing habits with a clear plan, a balanced portfolio, and a long-term perspective.",
+                "readTime": "5 min read",
+                "author": "Finora Editorial",
+                "intro": "Build better investing habits with a clear plan, a balanced portfolio, and a long-term perspective.",
+                "sections": [
+                  {
+                    "title": "Start with your goals",
+                    "text": "Give each investment a purpose. Consider what you are saving for, when you will need the money, and how comfortable you are with changes in value."
+                  },
+                  {
+                    "title": "Diversify thoughtfully",
+                    "text": "Holding a mix of assets can help reduce your dependence on any one investment. Diversification can manage some risks, but it cannot prevent every loss."
+                  },
+                  {
+                    "title": "Make consistency a habit",
+                    "text": "A regular contribution schedule can make investing easier to maintain. Review your plan periodically and keep costs, taxes, and changing circumstances in mind."
+                  }
+                ],
+                "takeaways": [
+                  "Define your goals and time horizon",
+                  "Understand risk before committing",
+                  "Review your plan at regular intervals"
+                ]
+              },
+              {
+                "slug": "mutual-funds-vs-stocks",
+                "title": "Mutual Funds vs Direct Stocks: Which Is Better?",
+                "category": "Market News",
+                "date": "Dec 12, 2026",
+                "day": "12",
+                "month": "Dec",
+                "image": "/images/growth.jpg",
+                "excerpt": "Understand the differences in management, diversification, and involvement before choosing your approach.",
+                "readTime": "5 min read",
+                "author": "Finora Editorial",
+                "intro": "Understand the differences in management, diversification, and involvement before choosing your approach.",
+                "sections": [
+                  {
+                    "title": "Two different ways to invest",
+                    "text": "Direct stock ownership gives you a stake in a particular company. A mutual fund pools money from many investors and follows a defined investment mandate."
+                  },
+                  {
+                    "title": "Consider time and involvement",
+                    "text": "Researching individual companies takes time and ongoing attention. A managed fund delegates investment selection, while still requiring you to understand its objectives, costs, and risks."
+                  },
+                  {
+                    "title": "Find a fit for your plan",
+                    "text": "Neither approach is right for everyone. Your knowledge, available time, time horizon, and comfort with risk can guide a discussion with a qualified adviser."
+                  }
+                ],
+                "takeaways": [
+                  "Compare costs and investment objectives",
+                  "Consider the time you can commit",
+                  "Read scheme and company documents"
+                ]
+              },
+              {
+                "slug": "reading-market-trends",
+                "title": "How to Read Market Trends Like a Pro",
+                "category": "Trading Guide",
+                "date": "Dec 08, 2026",
+                "day": "08",
+                "month": "Dec",
+                "image": "/images/analytics.jpg",
+                "excerpt": "Get to know the indicators, context, and questions that can help you make sense of market movements.",
+                "readTime": "5 min read",
+                "author": "Finora Editorial",
+                "intro": "Get to know the indicators, context, and questions that can help you make sense of market movements.",
+                "sections": [
+                  {
+                    "title": "Look beyond a single price",
+                    "text": "A price chart is only one part of the picture. Consider the period you are viewing, trading volume, company developments, and wider market conditions."
+                  },
+                  {
+                    "title": "Understand what indicators can tell you",
+                    "text": "Moving averages and volume measures can help describe historical patterns. They are tools for analysis rather than guarantees of future performance."
+                  },
+                  {
+                    "title": "Keep a clear risk framework",
+                    "text": "Decide in advance how much uncertainty you are comfortable with. Avoid treating a short-term trend as a promise, and use multiple sources when researching."
+                  }
+                ],
+                "takeaways": [
+                  "View trends in their wider context",
+                  "Learn the limitations of each indicator",
+                  "Keep risk management part of your plan"
+                ]
+              },
+              {
+                "slug": "diversified-portfolio",
+                "title": "How to Build a Diversified Investment Portfolio",
+                "category": "Investment Tips",
+                "date": "Dec 05, 2026",
+                "day": "05",
+                "month": "Dec",
+                "image": "/images/growth.jpg",
+                "excerpt": "Learn how to balance different investments around your goals, time horizon, and appetite for risk.",
+                "readTime": "5 min read",
+                "author": "Finora Editorial",
+                "intro": "Learn how to balance different investments around your goals, time horizon, and appetite for risk.",
+                "sections": [
+                  {
+                    "title": "What is a diversified portfolio?",
+                    "text": "A diversified portfolio combines different investments, sectors, or asset classes. Its purpose is to avoid relying too heavily on one company or one type of investment."
+                  },
+                  {
+                    "title": "Build around your objectives",
+                    "text": "Begin with your time horizon and the role each investment plays. A financial goal that is close may call for a different approach from a goal several decades away."
+                  },
+                  {
+                    "title": "Review and rebalance",
+                    "text": "Over time, market movements can change the balance of a portfolio. Periodic reviews help you see whether the mix still reflects your original objectives and current needs."
+                  }
+                ],
+                "takeaways": [
+                  "Spread exposure across different investments",
+                  "Understand the role of each holding",
+                  "Review changes to your circumstances"
+                ]
+              },
+              {
+                "slug": "understanding-ipos",
+                "title": "Understanding IPOs: A Guide for New Investors",
+                "category": "Market News",
+                "date": "Dec 02, 2026",
+                "day": "02",
+                "month": "Dec",
+                "image": "/images/office.jpg",
+                "excerpt": "Understand the journey from private company to public market and the questions to ask before an IPO.",
+                "readTime": "5 min read",
+                "author": "Finora Editorial",
+                "intro": "Understand the journey from private company to public market and the questions to ask before an IPO.",
+                "sections": [
+                  {
+                    "title": "What happens in an IPO?",
+                    "text": "An initial public offering allows a company to offer shares to public investors. The offer documents explain the business, its financials, proposed use of funds, and risks."
+                  },
+                  {
+                    "title": "Do your own research",
+                    "text": "Look at the business model, competition, financial history, and valuation. Public attention and subscription levels do not guarantee future returns."
+                  },
+                  {
+                    "title": "Keep your wider plan in view",
+                    "text": "An IPO is one possible investment opportunity. Consider how it fits your portfolio and whether you understand the possibility of price volatility after listing."
+                  }
+                ],
+                "takeaways": [
+                  "Read the offer documents carefully",
+                  "Understand valuation and business risks",
+                  "Avoid making decisions on hype alone"
+                ]
+              },
+              {
+                "slug": "investing-habits",
+                "title": "Small Habits. A Stronger Financial Future.",
+                "category": "Investment Tips",
+                "date": "Nov 28, 2026",
+                "day": "28",
+                "month": "Nov",
+                "image": "/images/meeting.jpg",
+                "excerpt": "A few simple routines can bring more clarity and intention to the way you manage your financial life.",
+                "readTime": "5 min read",
+                "author": "Finora Editorial",
+                "intro": "A few simple routines can bring more clarity and intention to the way you manage your financial life.",
+                "sections": [
+                  {
+                    "title": "Make space for a regular check-in",
+                    "text": "Set aside time to review your savings, spending, and financial goals. A clear picture of your current position makes the next step easier to identify."
+                  },
+                  {
+                    "title": "Keep learning",
+                    "text": "Learn the terminology of the investments you are considering. Ask questions about costs, access to your money, and what could go wrong."
+                  },
+                  {
+                    "title": "Adapt as life changes",
+                    "text": "Your priorities can change with a new job, family commitments, or a different time horizon. Update your plan so it continues to reflect your life."
+                  }
+                ],
+                "takeaways": [
+                  "Set a regular time to review your finances",
+                  "Keep records and understand costs",
+                  "Update your goals when circumstances change"
+                ]
+              }
+            ],
+            "categories": [
+              "All Insights",
+              "Investment Tips",
+              "Market News",
+              "Trading Guide"
+            ]
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "FinoraTeam1": {
+            "eyebrow": "GOOD PEOPLE. CLEAR THINKING.",
+            "title": "Expertise with",
+            "highlight": "a human touch.",
+            "description": "A team of curious minds and experienced professionals, united by one purpose: helping you move forward.",
+            "demoLabel": "Illustrative team profiles",
+            "items": [
+              {
+                "name": "Rohit Sharma",
+                "role": "Chief Executive Officer",
+                "description": "Bringing a thoughtful, people-first perspective to investment advisory and wealth management.",
+                "image": "/images/rohit.jpg"
+              },
+              {
+                "name": "Priya Mehta",
+                "role": "Chief Investment Officer",
+                "description": "Focused on equity research, portfolio construction, and the bigger picture.",
+                "image": "/images/priya.jpg"
+              },
+              {
+                "name": "Amit Verma",
+                "role": "Head of Research",
+                "description": "Turning complex market information into clear, useful perspectives.",
+                "image": "/images/amit.jpg"
+              },
+              {
+                "name": "Neha Kapoor",
+                "role": "Financial Planning Head",
+                "description": "Helping people connect their everyday decisions with their long-term goals.",
+                "image": "/images/neha.jpg"
+              },
+              {
+                "name": "Karan Malhotra",
+                "role": "Risk Management Lead",
+                "description": "Making risk awareness a natural part of every investment conversation.",
+                "image": "/images/rohit.jpg"
+              },
+              {
+                "name": "Sneha Rathi",
+                "role": "Client Relationship Manager",
+                "description": "Building lasting relationships through care, clarity, and personal attention.",
+                "image": "/images/priya.jpg"
+              }
+            ]
+          }
+        }
+      },
+      "Values": {
+        "variants": {
+          "FinoraValues1": {
+            "eyebrow": "OUR GUIDING PRINCIPLES",
+            "title": "A shared purpose.",
+            "highlight": "An enduring promise.",
+            "description": "Our values shape every conversation and every decision.",
+            "items": [
+              {
+                "icon": "shield",
+                "title": "Integrity, Always",
+                "description": "Clear communication and transparency, from the very first conversation."
+              },
+              {
+                "icon": "users",
+                "title": "People Come First",
+                "description": "Your priorities, your pace, and your definition of progress."
+              },
+              {
+                "icon": "leaf",
+                "title": "A Long-Term Perspective",
+                "description": "Building lasting relationships and keeping your bigger picture in view."
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "FinoraContact1": {
+            "eyebrow": "Let’s Connect",
+            "title": "A Conversation Today.",
+            "highlight": "A Brighter Tomorrow.",
+            "description": "Have a question or need some guidance? Our team is here to listen and help you find your next step.",
+            "features": [
+              {
+                "icon": "clock",
+                "title": "Quick Response",
+                "description": "We’ll get back to you as soon as possible."
+              },
+              {
+                "icon": "lock",
+                "title": "Personal Attention",
+                "description": "A thoughtful conversation about your goals."
+              },
+              {
+                "icon": "headphones",
+                "title": "Expert Support",
+                "description": "Guidance that starts with understanding you."
+              }
+            ],
+            "form": {
+              "title": "Send Us a Message",
+              "description": "Tell us a little about your goals. Your next chapter starts with a conversation.",
+              "nameLabel": "Full name",
+              "emailLabel": "Email address",
+              "phoneLabel": "Phone number",
+              "serviceLabel": "Select a service",
+              "investmentLabel": "Your investment experience",
+              "investmentTypes": [
+                "Just getting started",
+                "Some investment experience",
+                "Experienced investor"
+              ],
+              "messageLabel": "Your message",
+              "messagePlaceholder": "Tell us about your requirements, goals, or questions…",
+              "consent": "I agree to share these details with Finora for this enquiry.",
+              "submitLabel": "Prepare Enquiry",
+              "emailNote": "Prepare your enquiry, then open the draft in your email app to review and send it.",
+              "readyTitle": "Your enquiry is ready",
+              "readyDescription": "Your message has been prepared. Open the draft below to review and send it from your email app."
+            },
+            "infoTitle": "Get in Touch With",
+            "infoHighlight": "Our Team",
+            "infoDescription": "Reach out through any of the following channels. We’d love to hear from you.",
+            "locationTitle": "Visit Our Office",
+            "locationDescription": "Let’s talk in person about your plans and possibilities. Find us in Andheri East, Mumbai.",
+            "mapUrl": "https://maps.google.com/maps?q=Andheri%20East%20Mumbai&t=&z=13&ie=UTF8&iwloc=&output=embed",
+            "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Andheri+East+Mumbai"
+          }
+        }
+      },
+      "Enquiry": {
+        "variants": {
+          "FinoraEnquiry1": {
+            "eyebrow": "Get in Touch",
+            "title": "Your Goals.",
+            "highlight": "Our Priority.",
+            "description": "Whether you’re starting out, planning ahead, or exploring something new, we’re here to help you make sense of the possibilities.",
+            "features": [
+              {
+                "icon": "shield",
+                "title": "Expert Guidance",
+                "description": "Start with an informed conversation."
+              },
+              {
+                "icon": "clock",
+                "title": "A Thoughtful Response",
+                "description": "Real attention to your individual needs."
+              },
+              {
+                "icon": "users",
+                "title": "Personal Support",
+                "description": "A partner for the journey ahead."
+              }
+            ],
+            "benefitsHeading": {
+              "eyebrow": "Why Enquire With Us",
+              "title": "Let’s Find Your",
+              "highlight": "Next Step.",
+              "description": "Every investor is different. Sharing a few details helps us understand your needs and prepare a more useful conversation."
+            },
+            "benefits": [
+              {
+                "icon": "users",
+                "title": "Personalized Advice",
+                "description": "A conversation shaped around your goals and comfort with risk."
+              },
+              {
+                "icon": "coins",
+                "title": "A Wide Range of Options",
+                "description": "Explore equities, mutual funds, and other investment possibilities."
+              },
+              {
+                "icon": "shield",
+                "title": "A Transparent Process",
+                "description": "Clear explanations and open communication at every step."
+              },
+              {
+                "icon": "chart",
+                "title": "Long-Term Partnership",
+                "description": "Support that grows with your changing needs."
+              }
+            ],
+            "form": {
+              "title": "Send Us a Message",
+              "description": "Tell us a little about your goals. Your next chapter starts with a conversation.",
+              "nameLabel": "Full name",
+              "emailLabel": "Email address",
+              "phoneLabel": "Phone number",
+              "serviceLabel": "Select a service",
+              "investmentLabel": "Your investment experience",
+              "investmentTypes": [
+                "Just getting started",
+                "Some investment experience",
+                "Experienced investor"
+              ],
+              "messageLabel": "Your message",
+              "messagePlaceholder": "Tell us about your requirements, goals, or questions…",
+              "consent": "I agree to share these details with Finora for this enquiry.",
+              "submitLabel": "Prepare Enquiry",
+              "emailNote": "Prepare your enquiry, then open the draft in your email app to review and send it.",
+              "readyTitle": "Your enquiry is ready",
+              "readyDescription": "Your message has been prepared. Open the draft below to review and send it from your email app."
+            }
+          }
+        }
+      },
+      "FAQ": {
+        "variants": {
+          "FinoraFAQ1": {
+            "eyebrow": "A LITTLE MORE CLARITY",
+            "title": "Good questions.",
+            "highlight": "Clear answers.",
+            "description": "Here are a few things you might be wondering.",
+            "items": [
+              {
+                "question": "How do I get started with Finora?",
+                "answer": "Use our enquiry form to tell us about your goals and the services you’re interested in. You can review and send your enquiry through your email app, or use the contact details on our contact page."
+              },
+              {
+                "question": "Which investment service is right for me?",
+                "answer": "That depends on your goals, time horizon, financial circumstances, and appetite for risk. Explore the service pages for an introduction, then have a conversation with a qualified professional."
+              },
+              {
+                "question": "Can I start if I’m new to investing?",
+                "answer": "Learning the basics is a useful first step. Our insights introduce key concepts, and you can use the enquiry form to request a conversation about getting started."
+              },
+              {
+                "question": "Are investment returns guaranteed?",
+                "answer": "No. Investments are subject to market risks, and values can rise or fall. Understand each investment’s terms, costs, and risks before making a decision."
+              }
+            ]
+          }
+        }
+      },
+      "Topbar": {
+        "variants": {
+          "FinoraTopbar1": {
+            "tagline": "A considered approach to your financial future.",
+            "location": "Mumbai, India"
+          }
+        }
+      }
+    }
+  }
+}
